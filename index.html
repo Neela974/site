@@ -1,53 +1,34 @@
 <!DOCTYPE html>
 <html lang="fr">
+    <!--Adaptation de la taille de l'écran-->
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>coucou</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Pavés de Paris</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <main class="jeu-conteneur">
+    <canvas id="jeu" width="960" height="540"></canvas>
 
-  <header>
-    <h1>coucou</h1>
-    <nav>
-      <a href="#presentation">Présentation</a>
-      <a href="#centres-interet">Centres d'intérêt</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-    <section id="presentation">
-      <h2>Présentation</h2>
-      <p>
-        Bonjour ! Je m'appelle [ton prénom] et voici ma toute première page web.
-        Je découvre le HTML et le CSS, et j'ai hâte d'apprendre à créer
-        mes propres sites.
-      </p>
-    </section>
-
-    <section id="centres-interet">
-      <h2>Mes centres d'intérêt</h2>
-      <ul>
-        <li>Apprendre à coder</li>
-        <li>Découvrir de nouvelles technologies</li>
-        <li>Créer des projets personnels</li>
-      </ul>
-    </section>
-
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>
-        Tu peux m'écrire à
-        <a href="mailto:exemple@email.com">exemple@email.com</a>.
-      </p>
-    </section>
+    <!-- Info sur les commandes de jeu  -->
+    <div class="commandes">
+      <div class="groupe">
+        <button data-key="arrowleft">◀</button>
+        <button data-key="arrowright">▶</button>
+      </div>
+      <div class="groupe">
+        <button data-key="h">➕</button>
+        <button data-key="x">🪨</button>
+        <button data-key="arrowup">⤒</button>
+      </div>
+    </div>
   </main>
+<!--Barre d'aide à la direction-->
+  <p class="aide">
+    ← → ou Q D : bouger &nbsp;|&nbsp; ↑ Z ou ESPACE : sauter &nbsp;|&nbsp; X ou F : lancer une pierre (sac : 20 max) &nbsp;|&nbsp; H ou E : trousse de secours &nbsp;|&nbsp; Saute par-dessus le gaz !
+  </p>
 
-  <footer>
-    <p>&copy; 2026 – Ma première page web</p>
-  </footer>
-
+  <script src="script.js"></script>
 </body>
 </html>
