@@ -1,9 +1,10 @@
+/*Largeur des éléments */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
+/*Interface du jeu*/
 body {
   min-height: 100vh;
   display: flex;
@@ -17,12 +18,12 @@ body {
   user-select: none;
   -webkit-user-select: none;
 }
-
+/*Position des éléments du jeu*/
 .jeu-conteneur {
   position: relative;
   width: min(100%, 960px);
 }
-
+/*Taille du jeu sur l'écran*/
 canvas {
   display: block;
   width: 100%;
@@ -35,7 +36,7 @@ canvas {
   background: #000;
   touch-action: none;
 }
-
+/*Texte d'aide pour les déplacements*/
 .aide {
   font-size: 0.9rem;
   color: #9fb0c3;
@@ -48,6 +49,7 @@ canvas {
   display: none;
 }
 
+/* Les commandes pour les appreil tactiles. */
 @media (pointer: coarse) {
   .commandes {
     display: flex;
@@ -64,7 +66,7 @@ canvas {
     display: flex;
     gap: 12px;
   }
-
+/*Taille et infos des commandes*/
   .commandes button {
     pointer-events: auto;
     width: 64px;
@@ -82,12 +84,12 @@ canvas {
   }
 }
 
-/* Petits écrans : boutons un peu plus compacts */
+/* Boutons de commade pour jouer avec la souris, ou écran */
 @media (pointer: coarse) and (max-width: 480px) {
   .groupe {
     gap: 6px;
   }
-
+/*Taille et emplacement des boutons de commande */
   .commandes button {
     width: 52px;
     height: 52px;
